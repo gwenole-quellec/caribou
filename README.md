@@ -70,12 +70,12 @@ CARIBOU compares hypothetical prioritization rules to support discussion, not pr
 
 The default simulation tests reductions of **5, 10, 15 and 20%**, with **10,000 sampled rules**, **seed 42** and no mission-purpose exclusions. Try fewer rules for a quick run. Keep per-rule results enabled and the default targets and pooling fractions to generate all standard artifacts.
 
-## Local and open source
+## Reference
 
-Download your results before closing or restarting the app: session data and temporary files are not a project backup. Never commit identifying travel records or geocoding caches to a public repository.
+If you use CARIBOU in your research, please cite:
 
-Command-line simulations and reporting remain available through `python -m caribou_simulation.<module>` and `python -m caribou_data.describe_missions`; use `--help` for options. Command-line outputs default to `artifacts/`, with simulation JSON reports in `artifacts/results/`.
-
-*CARIBOU: Carbon Allocation for Research trIps: Budget Optimization and Utilization.*
+Quellec G., Le Stum M., Guezou-Philippe A., Daho M. E. H., Visvikis D. (2026).
+**CARIBOU: A Monte Carlo framework for evaluating carbon budget allocation policies in academic travel.**
+[arXiv:2612.22512](https://arxiv.org/abs/2612.22512).
 
 License: [BSD 3-Clause](LICENSE).
