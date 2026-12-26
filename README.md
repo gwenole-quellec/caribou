@@ -1,8 +1,18 @@
-# 🦌 CARIBOU
+# CARIBOU
 
-<p align="center"><img src="caribou.png" alt="CARIBOU logo" width="300"></p>
+> Carbon Allocation for Research trIps: Budget Optimization and Utilization
 
-**One team. Many trips. Shared carbon budgets.**
+```text
+ \  \ | /       \ | /  /
+  \__\|/         \|/__/
+      \           /
+       \         /        One team.
+    /\__\_______/__/\     Many trips.
+    \__   o   o   __/     Shared carbon budgets.
+       \         /
+        \   ^   /
+         \_____/
+```
 
 CARIBOU helps research teams understand their travel emissions and explore how carbon budgets could affect their missions. It turns travel records into complete missions, makes their footprint visible, and compares individual and shared team budgets at different emission-reduction targets.
 
